@@ -1,12 +1,7 @@
-🤖 Discord Bot Testing Project
+# Discord Bot Project
 
-Welcome to my Discord Bot Project repository!
+My older Discord bot, written in Python. It's a self-bot, so it runs on a user account instead of a bot account. Discord doesn't allow that, so I'm only keeping this up as old code.
 
-🔍 Project Overview:
-This repository serves as a testing ground for my Discord Bot. Feel free to explore the code and witness the bot in action.
+Commands include user and server info, IP lookups, port scans, 8ball and some joke ones.
 
-🚀 Incorporated Language:
-
-- Python
-
-Have fun testing and experimenting with the bot! If you have any questions or feedback, don't hesitate to reach out.
+My newer bot is [Discord-Bot-Updater](https://github.com/BrillyBril/Discord-Bot-Updater).
